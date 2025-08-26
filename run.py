@@ -207,7 +207,6 @@ async def example6() -> None:
 
 if __name__ == "__main__":
     ex = (sys.argv[1] if len(sys.argv) > 1 else "example1").lower()
-    ex = "example6"
     table = {
         "example1": example1,
         "example2": example2,
