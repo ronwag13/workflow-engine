@@ -1,4 +1,5 @@
 # Workflow Engine (Python, asyncio) — V1
+Tested on Python 3.11
 
 Small DAG engine with parallel execution and trigger rules, all in-memory.
 
